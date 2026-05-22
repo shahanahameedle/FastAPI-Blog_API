@@ -1,6 +1,6 @@
 # Blog_API
 
-A simple FastAPI CRUD Blog API project built using Python and FastAPI.
+A FastAPI CRUD Blog API project built using Python and FastAPI.
 
 ## Features
 
